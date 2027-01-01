@@ -1,0 +1,4 @@
+interface:
+  display_name: "音频标签整理"
+  short_description: "识别有声书和影视音频，预览并批量写入标签，核对文件名和标签文本"
+  default_prompt: "用 $audio-tagger 整理这个文件夹的音频，先让我确认文件名和标签。"
